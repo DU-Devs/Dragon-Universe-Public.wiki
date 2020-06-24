@@ -1,0 +1,1 @@
+Welcome to the Dragon Universe wiki!  This is a work in progress, of course, but will hopefully become a fleshed-out and useful resource for information relating to the game going forward.
