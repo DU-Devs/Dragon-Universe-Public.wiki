@@ -1,5 +1,5 @@
 # Player Stats
-This page is an overview of all of the statistics a player-character has to keep track of.  It will go over the basics of what each stat does.
+**This page is an overview of all of the statistics a player-character has to keep track of.  It will go over the basics of what each stat does.**
 
 ### Battle Power
 Battle Power (often shortened to "BP") is a general indicator of your character's overall power level.  It acts as a simple means of determining how close you are to someone else in power- not taking your other stats into consideration.  The specifics of how things work are more complicated than the scope of this page.  The important idea to note is that, given the same stats, a player with higher battle power is 'stronger' than the one with lower.
