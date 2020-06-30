@@ -33,3 +33,6 @@ Regeneration is how quickly your health recovers.  The greater your regeneration
 
 ### Recovery
 Recovery is how quickly your energy recovers.  The greater your recovery, the greater energy you recover each time you regain it.  This can be sped up by using an upgraded Regenerator item or meditating.  Recovery also affects how quickly you gain power when charging a beam or using the Power Up skill.
+
+### Anger
+Anger is how much power you gain when you enter an Angered state.  When you become angered, your health and energy will restore to max and your BP will be multiplied by this amount.  The power gained from this state vanishes when you calm.
