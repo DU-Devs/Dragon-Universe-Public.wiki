@@ -1,5 +1,32 @@
-# Transformations
 In Dragon Universe, there is a great many transformations that can be accessed.  Some are exclusive to a specific race (or races), others are available to anyone who can meet the requirements.  This page will go over the details for these transformations- it should cover their requirements and usage in adequate detail.
 
 ### Omega Yasai
-Exclusive to the Yasai and Half Yasai, this is a transformation that marks the race's [[ascension|Ascension]].  
+Exclusive to the Yasai and Half Yasai, this is a transformation that marks the race's [[ascension|Ascension]].  Depending on what class of Yasai you are, you may achieve this form at a different point in time compared to other Yasai.
+* "Normal" Yasai require 1'000'000 current BP, with a minimum base of 500'000.
+* "Low Class" Yasai require 900'000 current BP, with a minimum base of 450'000.
+* "Elite" Yasai are unique, as they are the only class of Yasai that ascend prior to achieving Omega Yasai.  They require 3'000'000 current BP, with a minimum base of 1'500'000.
+* "Legendary" Yasai require 5'000'000 current BP, with a minimum base of 2'500'000.
+* "Half" Yasai require 850'000 current BP, with a minimum base of 425'000.
+
+All forms of Omega Yasai (Except for Legendary Yasai.  More on them later.) are achieved when the Yasai meets the requirement and becomes angered.  Depending on the kind of anger, and whether or not a Yasai has been "inspired" for the Omega Yasai form, the requirement may be higher or lower.
+* "Death Anger" is caused by witnessing another player (both must be 'good' if alignments are enabled) that you have spent sufficient time around die.  Death Anger neither raises nor lowers the requirement, making it the baseline for achieving Omega Yasai.
+* Through normal anger, the requirement is 3 times higher.  If inspired, it is only 1.6 times higher.
+
+### Omega Yasai 2 and 3
+These forms are also exclusive to Yasai.  However, Legendary Yasai can not attain these forms.
+
+Omega Yasai 2 requirements:
+* Yasai require 150'000'000 current BP, with a minimum base of 75'000'000.
+* "Half" Yasai require 120'000'000 current BP, with a minimum base of 60'000'000.
+* Through normal anger, the requirement is 1.8 times higher.  If inspired, it is only 1.3 times higher.
+
+Omega Yasai 3 requirements:
+* Yasai require 600'000'000 current BP, with a minimum base of 200'000'000.
+* "Half" Yasai require 800'000'000 current BP, with a minimum base of 266'666'667.
+* Through normal anger, the requirement is 1.4 times higher.  If inspired, it is only 1.3 times higher.
+
+### Omega Yasai 4
+This is a form exclusive to Yasai.  Half Yasai and Legendary Yasai can not achieve this form.  Unlike the other forms of Omega Yasai, this transformation is not achieved through anger or combat.  You must first fully master Omega Yasai and Omega Yasai 2.  Then, you create and upgrade a Moon item (it will turn black).  Place it on the ground in front of you and use it (Be sure you are in base form).  You will have a chance of transforming into a Golden Great Ape.  Once the golden ape form has ended, you will transform into an Omega Yasai 4 if you meet the requirements.  This form can be exited as normal, and entered at-will by clicking yourself while in base form.
+
+* Base BP must be 350'000'000 at minimum to achieve this form.  Even if you become a Golden Great Ape, if your base is below this you will not become an Omega Yasai 4.
+
