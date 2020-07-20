@@ -1,2 +1,1 @@
-# Ascension
 Ascension is a concept that marks a change in the game's pacing, and introduces some new mechanics (such as many transformations).  Most races achieve ascension by reaching a certain base Battle Power level.
