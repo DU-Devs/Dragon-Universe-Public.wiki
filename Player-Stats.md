@@ -1,4 +1,3 @@
-# Player Stats
 **This page is an overview of all of the statistics a player-character has to keep track of.  It will go over the basics of what each stat does.**
 
 ### Battle Power
