@@ -1,5 +1,5 @@
 In Dragon Universe, there is a great many transformations that can be accessed.  Some are exclusive to a specific race (or races), others are available to anyone who can meet the requirements.  This page will go over the details for these transformations- it should cover their requirements and usage in adequate detail.
-
+# Yasai
 ### Omega Yasai
 Exclusive to the Yasai and Half Yasai, this is a transformation that marks the race's [[ascension|Ascension]].  Depending on what class of Yasai you are, you may achieve this form at a different point in time compared to other Yasai.  The majority of these forms simply grant an ever-increasing amount of power.  This form grants 1.35x base power and adds 10'000'000 base BP.
 * "Normal" Yasai require 1'000'000 current BP, with a minimum base of 500'000.
