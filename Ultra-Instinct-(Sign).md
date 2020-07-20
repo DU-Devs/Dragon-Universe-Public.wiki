@@ -1,5 +1,3 @@
-# Ultra Instinct (Sign)
-
 Ultra Instinct (Sign) is a powerful transformation, achievable by every race in the game.  It has strict requirements and has a relatively short timer for use.  However, the benefits it adds typically make up for these drawbacks.  While in the form, you are able to dodge nearly any attack and negate most abilities.  It's also the flashiest transformation in the game, and has a bad-ass theme song (if you play with sounds enabled).
 
 ### Requirements
