@@ -10,7 +10,7 @@ Exclusive to the Yasai and Half Yasai, this is a transformation that marks the r
 
 All forms of Omega Yasai (Except for Legendary Yasai.  More on them later.) are achieved when the Yasai meets the requirement and becomes angered.  Depending on the kind of anger, and whether or not a Yasai has been "inspired" for the Omega Yasai form, the requirement may be higher or lower.
 * "Death Anger" is caused by witnessing another player (both must be 'good' if alignments are enabled) that you have spent sufficient time around die.  Death Anger neither raises nor lowers the requirement, making it the baseline for achieving Omega Yasai.
-* Through normal anger, the requirement is 3 times higher.  If inspired, it is only 1.6 times higher.
+* Through normal anger, the minimum base requirement is 1.6x higher.  If inspiration is enabled and you are **not** inspired, the current BP required increases 3x.
 
 ### Omega Yasai 2 and 3
 These forms are also exclusive to Yasai.  However, Legendary Yasai can not attain these forms.
@@ -18,14 +18,14 @@ These forms are also exclusive to Yasai.  However, Legendary Yasai can not attai
 Omega Yasai 2 requirements:
 * Yasai require 150'000'000 current BP, with a minimum base of 75'000'000.
 * "Half" Yasai require 120'000'000 current BP, with a minimum base of 60'000'000.
-* Through normal anger, the requirement is 1.8 times higher.  If inspired, it is only 1.3 times higher.
+* Through normal anger, the minimum base requirement is 1.3x higher.  If inspiration is enabled and you are **not** inspired, the current BP required increases 1.8x.
 
 This form grants 1.35x more BP than Omega Yasai, and adds an additional 100'000'000 base BP.
 
 Omega Yasai 3 requirements:
 * Yasai require 600'000'000 current BP, with a minimum base of 200'000'000.
 * "Half" Yasai require 800'000'000 current BP, with a minimum base of 266'666'667.
-* Through normal anger, the requirement is 1.4 times higher.  If inspired, it is only 1.3 times higher.
+* Through normal anger, the minimum base requirement is 1.3x higher.  If inspiration is enabled and you are **not** inspired, the current BP required increases 1.4x.
 
 This form grants 1.5x more BP than Omega Yasai 2, and adds an additional 250'000'000 base BP.
 
