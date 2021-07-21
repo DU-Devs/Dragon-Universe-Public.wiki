@@ -1,7 +1,7 @@
 In Dragon Universe, there is a great many transformations that can be accessed.  Some are exclusive to a specific race (or races), others are available to anyone who can meet the requirements.  This page will go over the details for these transformations- it should cover their requirements and usage in adequate detail.
 # General Transformations
 ### Mystic
-The ultimate potential of a fighter, awakened. This form multiplies current BP by 1.85x to races other than Yasais, Half Yasais, and Spirit Dolls, who get 1.35x, 1.1x, and 1.1x respectively. It adds 750'000'000 BP during use, and does not drain at all.
+The ultimate potential of a fighter, awakened. This form multiplies current BP by 1.85x to races other than Yasais, Half Yasais, and Spirit Dolls, who get 2.2x, 1.95x, and 1.95x respectively. It adds 750'000'000 BP during use, and does not drain at all.
 
 Mystic is achieved when a player has reached 1'500'000'000 unlocked BP, which is attained through having your potential unlocked.
 Races restricted from using Mystic are, Android, Bio-Android, Frost Lord, Majin, Cyborg, and Legendary Yasai.
