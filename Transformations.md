@@ -1,4 +1,17 @@
 In Dragon Universe, there is a great many transformations that can be accessed.  Some are exclusive to a specific race (or races), others are available to anyone who can meet the requirements.  This page will go over the details for these transformations- it should cover their requirements and usage in adequate detail.
+# General Transformations
+### Mystic
+The ultimate potential of a fighter, awakened. This form grants 1.85x power to races other than Yasais, Half Yasais, and Spirit Dolls, who get 1.35x, 1.1x, and 1.1x respectively. It adds 750'000'000 BP during use.
+Mystic is achieved when a player has reached 1'500'000'000 unlocked BP, which is attained through having your potential unlocked.
+Races restricted from using Mystic are, Android, Bio-Android, Frost Lord, Majin, Cyborg, and Legendary Yasai.
+This form also has the following effects upon stats,
++0.4 Recov
+1.6x Spd
+1.3x Off
+1.6x SpdMod
+1.3x OffMod
+1.2x Stamina Regen
+
 # Yasai
 ### Omega Yasai
 Exclusive to the Yasai and Half Yasai, this is a transformation that marks the race's [[ascension|Ascension]].  Depending on what class of Yasai you are, you may achieve this form at a different point in time compared to other Yasai.  The majority of these forms simply grant an ever-increasing amount of power.  This form grants 1.35x base power and adds 10'000'000 base BP.
@@ -41,3 +54,5 @@ This form grants more than just power.  Unlike the other Omega Yasai forms, it d
 * 1.5x regeneration
 * 0.9x recovery
 * 0.5x powerup rate
+
+# Human
