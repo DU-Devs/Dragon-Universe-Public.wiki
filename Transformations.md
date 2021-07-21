@@ -5,7 +5,8 @@ The ultimate potential of a fighter, awakened. This form multiplies current BP b
 
 Mystic is achieved when a player has reached 1'500'000'000 unlocked BP, which is attained through having your potential unlocked.
 Races restricted from using Mystic are, Android, Bio-Android, Frost Lord, Majin, Cyborg, and Legendary Yasai.
-This form also has the following effects upon stats,
+
+This form also has the following effects,
 * +0.4 Recov
 * 1.6x Spd
 * 1.3x Off
@@ -17,7 +18,8 @@ This form also has the following effects upon stats,
 Unleash your full power, expanding your muscles and size at the cost of speed and stamina. This transformation adds 1'000 BP during use, multiplies current BP by 1.25x, and drains Stamina.
 
 To attain Pump Up, you require 300 base BP and 2'500 Max Ki. Races restricted from using Pump Up are, Yasai, Half Yasai, Android, Bio-Android, Frost Lord, Cyborg, and Spirit Doll.
-This form also has the following effect upon stats,
+
+This form also has the following effects,
 * disableStamRecovery
 * 1.4x Str
 * 1.4x StrMod
@@ -29,7 +31,13 @@ This form also has the following effect upon stats,
 * 1.2x ResMod
 
 ### Limit Break
-Limit Break is attained once you learn Power Control. 
+Limit Break is attained once you learn Power Control. It multiplies current BP by 3x, and drains large amounts of Health.
+
+The form has the following effects,
+* disableHPRecovery
+* 3x Recov
+* 1.6x Off
+* 1.6x OffMod
 
 # Yasai
 ### Omega Yasai
