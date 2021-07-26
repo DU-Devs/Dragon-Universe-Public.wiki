@@ -25,13 +25,13 @@ Speed is how quick your character can move.  It has an effect on the cooldown of
 Accuracy is how precise your attacks are.  It has a minor effect on ki attack homing, and a greater effect on the likelihood of your attacks landing.  Higher accuracy means less chance of your attacks being dodged- though BP affects this greatly as well.
 
 ### Reflex
-Reflex is how quickly your character reacts to incoming attacks.  Higher reflex means a greater chance of dodging or deflecting attacks and skills.  It also has a minor effect on your total stamina pool.  (Higher reflex: higher stamina.)
+Reflex is how quickly your character reacts to incoming attacks.  Higher reflex means a greater chance of dodging or deflecting attacks and skills, and it also affects how much melee damage you take, albeit minorly.  It also has a minor effect on your total stamina pool.  (Higher reflex: higher stamina.)
 
 ### Regeneration
-Regeneration is how quickly your health recovers.  The greater your regeneration, the greater health you regenerate each time you regain it.  This can be sped up by using a Regenerator item, meditating, and using the Regenerate skill.
+Regeneration is how quickly your health recovers.  The greater your regeneration, the greater health you regenerate each time you regain it, however, the higher your Regeneration, the more damage you take.  This can be sped up by using a Regenerator item, meditating, and using the Regenerate skill. Regeneration cannot be allocated into with points during customization at the start of the game, and is dependent on Race.
 
 ### Recovery
-Recovery is how quickly your energy recovers.  The greater your recovery, the greater energy you recover each time you regain it.  This can be sped up by using an upgraded Regenerator item or meditating.  Recovery also affects how quickly you gain power when charging a beam or using the Power Up skill.
+Recovery is how quickly your energy recovers.  The greater your recovery, the greater energy you recover each time you regain it.  This can be sped up by using an upgraded Regenerator item or meditating.  Recovery also affects how quickly you gain power when charging a beam or using the Power Up skill. Recovery cannot be allocated into with points during customization at the start of the game, and is dependent on Race.
 
 ### Anger
-Anger is how much power you gain when you enter an Angered state.  When you become angered, your health and energy will restore to max and your BP will be multiplied by this amount.  The power gained from this state vanishes when you calm.
+Anger is how much power you gain when you enter an Angered state.  When you become angered, your health and energy will restore to max and your BP will be multiplied by this amount.  The power gained from this state vanishes when you calm. Anger cannot be allocated into with points during customization at the start of the game, and is dependent on Race.
