@@ -82,4 +82,15 @@ This form grants more than just power.  Unlike the other Omega Yasai forms, it d
 * 0.9x recovery
 * 0.5x powerup rate
 
-# Human
+# Human & Tsujin
+### Third Eye
+Third Eye is the only form that is limited to Human and Tsujin. It multiplies BP by 1.4x during use.
+
+The form has the following effects,
+* 1.2x Eff
+* 1.4x For
+* 1.4x ForMod
+* 2x MedMod
+* 2x MasteryMod
+* 0.5x LeechRate
+* 0.5x MaxAnger
