@@ -97,7 +97,7 @@ _Android_
 
 --------------------------------------------------------------------------------
 
---Lone Wolf--
+### Lone Wolf
 Increase base damage output and mitigation by 15% when not in a party. (Max: 1 | Cost: 5)
 
 May not have any of the following traits: 
@@ -106,7 +106,7 @@ Tenacious Teamwork
 
 --------------------------------------------------------------------------------
 
---Pack Mentality--
+### Pack Mentality
 Decrease penalties for group-based combat by 5%. (Max: 1 | Cost: 5)
 
 May not have any of the following traits: 
@@ -114,19 +114,21 @@ Lone Wolf
 
 --------------------------------------------------------------------------------
 
---Fulfilled Potential--
+### Fulfilled Potential
 Decrease all modifications from transformations by 10% per rank and increase Battle Power outside of transformations by 30% per rank. (Max: 5 | Cost: 1)
 
 Must have a base power tier of at least 5 x rank. (5, 10, 15, etc.)
+
 --------------------------------------------------------------------------------
 
---Super Slam--
+### Super Slam
 Melee attacks that successfully knockback opponents have a 50% chance to knock them back up to 4x further. (Max: 1 | Cost: 1)
 
 Must have a base power tier of 10 or higher.
+
 --------------------------------------------------------------------------------
 
---Tenacious Teamwork--
+### Tenacious Teamwork
 When you are knocked out, a bonus of 100% health and energy is divided amongst conscious party members.(Eg. 50% each if 2 other party members are conscious.) (Max: 1 | Cost: 1)
 
 May not have any of the following traits: 
@@ -134,7 +136,7 @@ Lone Wolf
 
 --------------------------------------------------------------------------------
 
---Xenophobe--
+### Xenophobe
 Increase base damage against opponents of a different race by 50%, but decrease attack gains from fighting them by 50% as well. (Max: 1 | Cost: 1)
 
 May not have any of the following traits: 
@@ -142,7 +144,7 @@ Xenophile
 
 --------------------------------------------------------------------------------
 
---Xenophile--
+### Xenophile
 Increase attack gains from fighting opponents of a different race by 10%, but decrease damage dealt to them by 10% as well. (Max: 1 | Cost: 1)
 
 May not have any of the following traits: 
@@ -150,16 +152,17 @@ Xenophobe
 
 --------------------------------------------------------------------------------
 
---Pacifist Tendencies--
+### Pacifist Tendencies
 Decrease damage dealt by 75%, but increase meditation gains by 50% and knowledge cap by 100%. (Max: 1 | Cost: 1)
 
 
 --------------------------------------------------------------------------------
 
---Emotional Awakening--
+### Emotional Awakening
 You have finally achieved an understanding of the emotions that organic life cling to so strongly. You are now able to become enraged in combat, gaining all the boons and banes this brings. (Enables anger and increases battle power by 50% while angered, but disables natural defensive bonuses unique to Droids.) (Max: 1 | Cost: 1)
 
 Race must be Android.
+
 --------------------------------------------------------------------------------
 
 --Chrono-fragility--
@@ -168,31 +171,32 @@ Your body can not handle the stress of the Time Chamber, causing you to age 10x 
 May not be immortal. Effects cease to function if immortality is gained after this trait.
 --------------------------------------------------------------------------------
 
---Nerd Rage--
+### Nerd Rage
 When angered, damage output and reduction are increased by 1 + half your Intelligence mod. Anger mod increased by 20%. (Max: 1 | Cost: 1)
 
 Race must be Tsujin.
+
 --------------------------------------------------------------------------------
 
---Ascendant Training--
+### Ascendant Training
 Choose one stat to instantly gain a point in. (Max: 4 | Cost: 5)
 
 
 --------------------------------------------------------------------------------
 
---Custom Focus--
+### Custom Focus
 You have gained the ability to change the focus of your skills and ki around. Gain 1 customizable buff per rank. (Max: 8 | Cost: 1)
 
 
 --------------------------------------------------------------------------------
 
---Great Ape Control--
+### Great Ape Control
 You have gained complete control over your faculties while in the Great Ape form. (Max: 1 | Cost: 1)
 
 
 --------------------------------------------------------------------------------
 
---Tail Training--
+### Tail Training
 You have learned to handle the discomfort and sensitivity brought on by people grabbing your damn tail. (Max: 25 | Cost: 0)
 
 --------------------------------------------------------------------------------
