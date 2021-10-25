@@ -169,6 +169,7 @@ Race must be Android.
 Your body can not handle the stress of the Time Chamber, causing you to age 10x faster while inside. However, you have acclimated to this, and now gain 3x faster in the normal world. (Note: disabled while immortal.) (Max: 1 | Cost: 5)
 
 May not be immortal. Effects cease to function if immortality is gained after this trait.
+
 --------------------------------------------------------------------------------
 
 ### Nerd Rage
