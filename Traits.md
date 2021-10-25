@@ -194,10 +194,14 @@ You have gained the ability to change the focus of your skills and ki around. Ga
 ### Great Ape Control
 You have gained complete control over your faculties while in the Great Ape form. (Max: 1 | Cost: 1)
 
+Must be a Yasai or Half Yasai.
+
 
 --------------------------------------------------------------------------------
 
 ### Tail Training
 You have learned to handle the discomfort and sensitivity brought on by people grabbing your damn tail. (Max: 25 | Cost: 0)
+
+Must be a Yasai or Half Yasai.
 
 --------------------------------------------------------------------------------
